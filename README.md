@@ -6,11 +6,17 @@ My study repo for **MAT 1322 (Calculus II)**. It holds my own handwritten worked
 
 ## My work
 
-[`my-notes/handwritten-notes.pdf`](my-notes/handwritten-notes.pdf) is 37 pages of worked examples in my own handwriting. They cover:
+[`my-notes/handwritten-notes.pdf`](my-notes/handwritten-notes.pdf) is 37 pages of worked examples in my own handwriting, written in course order across the whole semester:
 
-- **Improper integrals**: splitting at a point, taking limits, deciding convergence or divergence
-- **Differential equations**: exponential growth and decay, radiocarbon dating, Newton's law of cooling
-- **Maclaurin series**: building series for new functions, differentiating series term by term, and using the alternating-series error bound to estimate integrals to a stated accuracy (e.g. error < 0.001)
+| Topic | What the notes cover |
+| --- | --- |
+| Improper integrals | Splitting at a point, taking limits, deciding convergence or divergence, the comparison test for integrals |
+| Applications of integration | Area between curves, volumes (disk, washer, shell), work (springs, cables, pumping water), hydrostatic force, average value, arc length, center of mass |
+| Differential equations | Euler's method, separable equations, growth and decay models, radiocarbon dating, Newton's law of cooling |
+| Sequences | Convergence by limits, L'Hôpital's rule and the squeeze theorem |
+| Series | Limit, geometric, telescoping, p-series, integral, comparison, limit comparison, alternating, absolute and conditional convergence, ratio and root tests |
+| Power, Taylor and Maclaurin series | Interval and radius of convergence, building series for new functions, the binomial series, estimating integrals to a stated error bound |
+| Multivariable calculus | Domains and ranges, traces and level curves, partial derivatives, tangent planes, linearization, directional derivatives, gradient maximum and minimum |
 
 My role: author of these notes. The `course-materials/` folder was not written by me.
 
@@ -27,9 +33,10 @@ Instructor and TA material for MAT 1322, kept here as a study reference. See [co
 ## Skills shown
 
 - Setting up and evaluating limits, series and integrals, and justifying each step
-- Judging convergence with the comparison and alternating-series tests
+- Choosing the right convergence test and checking its conditions (positive, decreasing, continuous)
 - Modelling real situations (decay, cooling, growth) with differential equations
 - Checking numerical accuracy with explicit error bounds
+- Extending single-variable ideas to functions of several variables (gradients, tangent planes)
 - Organizing a document collection so it is easy to navigate
 
 ## Layout
