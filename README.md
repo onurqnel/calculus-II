@@ -6,7 +6,7 @@ My study repo for **MAT 1322 (Calculus II)**. It holds my own handwritten worked
 
 ## My work
 
-[`my-notes/handwritten-notes.pdf`](my-notes/handwritten-notes.pdf) is 39 pages of worked examples in my own handwriting. They cover:
+[`my-notes/handwritten-notes.pdf`](my-notes/handwritten-notes.pdf) is 37 pages of worked examples in my own handwriting. They cover:
 
 - **Improper integrals**: splitting at a point, taking limits, deciding convergence or divergence
 - **Differential equations**: exponential growth and decay, radiocarbon dating, Newton's law of cooling
